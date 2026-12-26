@@ -1,33 +1,49 @@
-<img src="header.svg" width="100%" alt="Samuel Monday Odekina, full-stack software developer in Abuja, Nigeria. How I work: understand, direct, check, release.">
+<a href="https://samuelodekina.kinatechinnovative.com"><img src="header.svg" width="100%" alt="Samuel Monday Odekina, full-stack software developer in Abuja, Nigeria. How I work: understand, direct, check, release."></a>
 
-I'm the founder of [Kinatech](https://www.kinatechinnovative.com). I build web, mobile and desktop software, and I teach computer and AI skills to young Nigerians.
+I'm the founder of [Kinatech](https://www.kinatechinnovative.com). I build web, mobile and desktop software with AI-assisted development, and I teach computer and AI skills to young Nigerians.
 
-I use Claude Code and OpenAI Codex every day. I study the problem, decide what to build, direct the work and check the result before it goes out.
+**[See my portfolio](https://samuelodekina.kinatechinnovative.com)** &nbsp;·&nbsp; **[Read my CV](https://samuelodekina.kinatechinnovative.com/assets/samuel-odekina-cv.pdf)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/samuelmondayodekina)**
 
-### Products
+## What I've built
 
-| | What it does | Try it |
-|---|---|---|
-| **ElianaCBT** | Exam practice for JAMB, WAEC, NECO, NABTEB and Post-UTME, with over 20,000 questions in 30 subjects. Works offline. | [Website](https://eliana.kinatechbrainz.com) · [Google Play](https://play.google.com/store/apps/details?id=com.elianacbt.app) |
-| **CafeAI** | One workspace for documents, stock, sales, exam practice and school assessments. | [askcafeai.com](https://askcafeai.com) |
-| **KinaTrust** | A digital wallet for data, bills, exam PINs and ID checks. | [Website](https://www.kinatrust.com) · [Google Play](https://play.google.com/store/apps/details?id=com.kinatrust.app) |
-| **BrainzRadar** | Scans new crypto tokens every five minutes and flags risks. | [brainzradar.online](https://brainzradar.online) |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://eliana.kinatechbrainz.com"><img src="eliana.webp" alt="ElianaCBT on desktop and mobile"></a>
+<h3>ElianaCBT</h3>
+Exam practice for JAMB, WAEC, NECO, NABTEB and Post-UTME, with over 20,000 questions in 30 subjects.<br><br>
+<a href="https://eliana.kinatechbrainz.com">Website</a> · <a href="https://play.google.com/store/apps/details?id=com.elianacbt.app">Google Play</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://askcafeai.com"><img src="cafeai.webp" alt="CafeAI on desktop and mobile"></a>
+<h3>CafeAI</h3>
+One workspace for documents, stock, sales, exam practice and school assessments.<br><br>
+<a href="https://askcafeai.com">Website</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.kinatrust.com"><img src="kinatrust.webp" alt="KinaTrust on desktop and mobile"></a>
+<h3>KinaTrust</h3>
+A digital wallet for data, bills, exam PINs and ID checks.<br><br>
+<a href="https://www.kinatrust.com">Website</a> · <a href="https://play.google.com/store/apps/details?id=com.kinatrust.app">Google Play</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://brainzradar.online"><img src="brainzradar.webp" alt="BrainzRadar on desktop and mobile"></a>
+<h3>BrainzRadar</h3>
+Scans new crypto tokens every five minutes and flags risks.<br><br>
+<a href="https://brainzradar.online">Website</a>
+</td>
+</tr>
+</table>
 
-### Client websites
+**Client websites:** [ApartmentBookings.ng](https://apartmentbookings.ng) · [Summerset Continental Hotel](https://www.summersetcontinentalhotel.com) · [Fardimark Security](https://www.fardimarksecurityltd.com) · [Kenterez Enterprises](https://www.kenterezenterprises.com)
 
-[ApartmentBookings.ng](https://apartmentbookings.ng) · [Summerset Continental Hotel](https://www.summersetcontinentalhotel.com) · [Fardimark Security](https://www.fardimarksecurityltd.com) · [Kenterez Enterprises](https://www.kenterezenterprises.com)
+## What I work with
 
-### Tools I work with
+**Web and mobile:** TypeScript, JavaScript, React, Next.js, React Native, Expo<br>
+**Backend:** Node.js, Express, PHP, Laravel, Python, FastAPI<br>
+**Data:** PostgreSQL, MySQL, MongoDB<br>
+**AI tools:** Claude Code, OpenAI Codex
 
-| | |
-|---|---|
-| **Web and mobile** | TypeScript, JavaScript, React, Next.js, React Native, Expo |
-| **Backend** | Node.js, Express, PHP, Laravel, Python, FastAPI |
-| **Data** | PostgreSQL, MySQL, MongoDB |
-| **AI** | Claude Code, OpenAI Codex |
-
-### Where is the code?
-
-My repositories are private because they run live products and client websites. I'm happy to walk you through how any of them works.
-
-**[Connect with me on LinkedIn](https://www.linkedin.com/in/samuelmondayodekina)**
+<sub>My project code is private because it runs live products and client websites. I'm happy to walk you through how any of it works.</sub>
